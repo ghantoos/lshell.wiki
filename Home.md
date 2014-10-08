@@ -18,14 +18,14 @@ lshell is a shell coded in Python, that lets you restrict a user's environment  
 | Arch Linux | http://aur.archlinux.org/packages.php?ID=31902 |
 
 ## Documentation
-* Installation - Installation description
-* Configuration - Configuration description
-* Todo - TODO list
-* Usage - Usage description
-* Use case - Description of a use case
-* Ossec_Integration - Monitor Lshell logs with Ossec
-* Changelog - Complete changelog
-* RPMBuild - Building your own RPM from the source tar.gz
+* [Installation](https://github.com/ghantoos/lshell/wiki/Installation) - Installation description
+* [Configuration](https://github.com/ghantoos/lshell/wiki/Configuration) - Configuration description
+* [Todo](https://github.com/ghantoos/lshell/wiki/Todo) - TODO list
+* [Usage](https://github.com/ghantoos/lshell/wiki/Usage) - Usage description
+* [Use case](https://github.com/ghantoos/lshell/wiki/Use_case) - Description of a use case
+* [Ossec Integration](https://github.com/ghantoos/lshell/wiki/Ossec_Integration) - Monitor Lshell logs with Ossec
+* [Changelog](https://github.com/ghantoos/lshell/wiki/Changelog) - Complete changelog
+* [RPMBuild](https://github.com/ghantoos/lshell/wiki/RPMBuild) - Building your own RPM from the source tar.gz
 
 ## Support
 If you want to contribute to this project, please do not hesitate. You can:
