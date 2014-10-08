@@ -1,5 +1,3 @@
-# Installation
-
 To install lshell, 3 options are available:
 ## Install using the setup.py
 This method uses uses python distutils to install everything in the right place.
