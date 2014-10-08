@@ -2,10 +2,10 @@ The list of options you can pass to lshell is the following:
 ```
 ~$ lshell --help
 Usage: lshell [OPTIONS]
-  --config <file> : Config file location (default /etc/lshell.conf)
-  --log    <dir>  : Log files directory
-  -h, --help      : Show this help message
-  --version       : Show version
+  --config <file>   : Config file location (default /etc/lshell.conf)
+  --<param> <value> : where <param> is *any* config file parameter
+  -h, --help        : Show this help message
+  --version         : Show version
 ```
 
 ### Built-in commands
