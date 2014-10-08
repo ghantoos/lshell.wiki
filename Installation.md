@@ -25,7 +25,7 @@ The Red Hat way:
 ```
 
 The provided RPM was built using CentOS5 and python2.4.
-If it is not compatible with your [Red Hat](http://www.redhat.com/) based distribution, you can [rebuild your own RPM using the lshell's SPEC file].
+If it is not compatible with your [Red Hat](http://www.redhat.com/) based distribution, you can [rebuild your own RPM using the lshell's SPEC file](https://github.com/ghantoos/lshell/wiki/RPMBuild).
 
 ## Install the deb package
 The Debian way:
