@@ -1,4 +1,3 @@
-## Configuration
 lshell needs a configuration file to start. By default, you can find lshell.conf in:
 
 | OS | Path |
