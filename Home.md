@@ -13,7 +13,7 @@ lshell is a shell coded in Python, that lets you restrict a user's environment  
 | Fedora | https://admin.fedoraproject.org/pkgdb/acls/name/lshell |
 | FreeBSD | http://www.freebsd.org/cgi/cvsweb.cgi/ports/shells/lshell/ |
 | NetBSD / pkgsrc | http://pkgsrc.se/shells/lshell |
-| Arch Linux | http://aur.archlinux.org/packages.php?ID=31902 |
+| Arch Linux | https://aur.archlinux.org/packages/python2-lshell/ |
 
 ## Documentation
 * [Installation](https://github.com/ghantoos/lshell/wiki/Installation) - Installation description
