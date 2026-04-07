@@ -20,7 +20,7 @@ lshell is a shell coded in Python, that lets you restrict a user's environment  
 * [Configuration](https://github.com/ghantoos/lshell/wiki/Configuration) - Configuration description
 * [Usage](https://github.com/ghantoos/lshell/wiki/Usage) - Usage description
 * [Ossec Integration](https://github.com/ghantoos/lshell/wiki/Ossec-Integration) - Monitor Lshell logs with Ossec
-* [Changelog]https://github.com/ghantoos/lshell/blob/pre-release/CHANGELOG.md) - Complete changelog
+* [Changelog](https://github.com/ghantoos/lshell/blob/pre-release/CHANGELOG.md) - Complete changelog
 * [RPMBuild](https://github.com/ghantoos/lshell/wiki/RPMBuild) - Building your own RPM from the source tar.gz
 
 ## Support
